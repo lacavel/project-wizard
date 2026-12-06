@@ -3,7 +3,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.lacavel</groupId>
   <artifactId>project-wizard</artifactId>
-  <version>1.0.0-SNAPSHOT</version>
+  <version>1.0.1-SNAPSHOT</version>
   <name>project-wizard</name>
   <description>Interactive Maven project generation CLI.</description>
   <url>https://github.com/lacavel/project-wizard</url>
